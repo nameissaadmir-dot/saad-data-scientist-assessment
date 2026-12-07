@@ -1,0 +1,259 @@
+id,task,message,reference,base_output,base_auto,finetuned_output,finetuned_auto,manual_base,manual_finetuned,agrees_with_metric,note
+te-0171,intent,"Message: Hey, I placed an order for a laptop stand by mistake. Can you cancel it? Thank you!",cancel_order,cancel_order,1,cancel_order,1,correct,correct,yes,
+te-0038,intent,Message: Can I speak to a human agent please? It is about my desk lamp.,speak_to_agent,speak_to_agent,1,speak_to_agent,1,correct,correct,yes,
+te-0006,intent,"Message: Hi, please send order #R36767 to my office in Toronto instead.",change_address,change_address,1,change_address,1,correct,correct,yes,
+te-0080,intent,"Message: Hey, my card was charged but order #K44447 shows as unpaid. Please help.",billing_issue,refund_request,0,billing_issue,1,wrong,correct,yes,"base confuses ""charged but unpaid"" (billing) with refund_request"
+te-0072,intent,Message: My webcam keeps disconnecting every few minutes. Thanks.,technical_issue,technical_issue,1,technical_issue,1,correct,correct,yes,
+te-0066,intent,Message: My card was charged but order #K73758 shows as unpaid. Thank you!,billing_issue,refund_request,0,billing_issue,1,wrong,correct,yes,"base confuses ""charged but unpaid"" (billing) with refund_request"
+te-0040,intent,Message: Please transfer me to a customer service representative about #K19905. Thanks.,speak_to_agent,change_address,0,speak_to_agent,1,wrong,correct,yes,base picks change_address for a request to talk to a person
+te-0034,intent,Message: My desk lamp keeps disconnecting every few minutes.,technical_issue,product_question,0,technical_issue,1,wrong,correct,yes,base reads a connectivity fault as a product question
+te-0148,extraction,Message: 2027-11-25: deliver 6 standing desks to the Chittagong warehouse.,"{""product"":""standing desk"",""quantity"":6,""city"":""Chittagong"",""delivery_date"":""2027-11-25""}","```json
+{
+  ""product"": ""standing desks"",
+  ""quantity"": 6,
+  ""city"": ""Chittagong"",
+  ""delivery_date"": ""2027-11-25""
+}
+```",0,"{""product"":""standing desk"",""quantity"":6,""city"":""Chittagong"",""delivery_date"":""2027-11-25""}",1,wrong,correct,yes,"base: right values, but plural product name and ```json fence (label convention)"
+te-0186,extraction,Message: Please send 29 monitor arms to our Dubai office by 16/12/2026.,"{""product"":""monitor arm"",""quantity"":29,""city"":""Dubai"",""delivery_date"":""2026-12-16""}","```json
+{
+  ""product"": ""monitor arms"",
+  ""quantity"": 29,
+  ""city"": ""Dubai"",
+  ""delivery_date"": ""2026-12-16""
+}
+```",0,"{""product"":""monitor arm"",""quantity"":29,""city"":""Dubai"",""delivery_date"":""2026-12-16""}",1,wrong,correct,yes,"base: plural product name (""monitor arms""); date dd/mm parsed correctly"
+te-0128,extraction,"Message: Hi, I'd like to order 24 headsets delivered to Sylhet on 2026-11-04.","{""product"":""headset"",""quantity"":24,""city"":""Sylhet"",""delivery_date"":""2026-11-04""}","```json
+{
+  ""product"": ""headsets"",
+  ""quantity"": 24,
+  ""city"": ""Sylhet"",
+  ""delivery_date"": ""2026-11-04""
+}
+```",0,"{""product"":""headset"",""quantity"":24,""city"":""Sylhet"",""delivery_date"":""2026-11-04""}",1,wrong,correct,yes,"base: plural product name. This item had leaked into raw train (tr-00291, stacked greeting); removed in cleaning"
+te-0015,extraction,"Message: Hi, I'd like to order 32 mechanical keyboards delivered to Lahore on 2026-06-27.","{""product"":""mechanical keyboard"",""quantity"":32,""city"":""Lahore"",""delivery_date"":""2026-06-27""}","```json
+{
+  ""product"": ""mechanical keyboards"",
+  ""quantity"": 32,
+  ""city"": ""Lahore"",
+  ""delivery_date"": ""2026-06-27""
+}
+```",0,"{""product"":""mechanical keyboard"",""quantity"":32,""city"":""Lahore"",""delivery_date"":""2026-06-27""}",1,wrong,correct,yes,base: plural product name
+te-0135,extraction,Message: Please send 40 monitor arms to our London office by 25 July 2027.,"{""product"":""monitor arm"",""quantity"":40,""city"":""London"",""delivery_date"":""2027-07-25""}","```json
+{
+  ""product"": ""monitor arms"",
+  ""quantity"": 40,
+  ""city"": ""London"",
+  ""delivery_date"": ""2027-07-25""
+}
+```",0,"{""product"":""monitor arm"",""quantity"":40,""city"":""London"",""delivery_date"":""2027-07-25""}",1,wrong,correct,yes,base: plural product name
+te-0106,extraction,"Message: Order request: webcam, quantity 16, deliver to Riyadh, date 2026-02-13.","{""product"":""webcam"",""quantity"":16,""city"":""Riyadh"",""delivery_date"":""2026-02-13""}","```json
+{
+  ""product"": ""webcam"",
+  ""quantity"": 16,
+  ""city"": ""Riyadh"",
+  ""delivery_date"": ""2026-02-13""
+}
+```",1,"{""product"":""webcam"",""quantity"":16,""city"":""Riyadh"",""delivery_date"":""2026-02-13""}",1,correct,correct,yes,"base JSON in ```json fence, accepted by the parser (format tolerance is intended)"
+te-0007,extraction,"Message: Order request: desk lamp, quantity 19, deliver to Karachi, date 2027-12-08.","{""product"":""desk lamp"",""quantity"":19,""city"":""Karachi"",""delivery_date"":""2027-12-08""}","```json
+{
+  ""product"": ""desk lamp"",
+  ""quantity"": 19,
+  ""city"": ""Karachi"",
+  ""delivery_date"": ""2027-12-08""
+}
+```",1,"{""product"":""desk lamp"",""quantity"":19,""city"":""Karachi"",""delivery_date"":""2027-12-08""}",1,correct,correct,yes,"base JSON in ```json fence, accepted"
+te-0004,tool_call,"Request: Schedule a call with Rafiq Silva for 2026-10-13, 2:45 pm.","{""tool"":""book_meeting"",""arguments"":{""person"":""Rafiq Silva"",""date"":""2026-10-13"",""time"":""14:45""}}","```json
+{""tool"": ""book_meeting"", ""arguments"": {""person"": ""Rafiq Silva"", ""date"": ""2026-10-13"", ""time"": ""14:45""}}
+```",1,"{""tool"":""book_meeting"",""arguments"":{""person"":""Rafiq Silva"",""date"":""2026-10-13"",""time"":""14:45""}}",1,correct,correct,yes,12h->24h time converted correctly by both
+te-0016,tool_call,Request: Has order R73852 shipped?,"{""tool"":""get_order_status"",""arguments"":{""order_id"":""R73852""}}","{""tool"": ""get_order_status"", ""arguments"": {""order_id"": ""R73852""}}",1,"{""tool"":""get_order_status"",""arguments"":{""order_id"":""R73852""}}",1,correct,correct,yes,
+te-0054,tool_call,Request: What's the weather in Abu Dhabi on 2026-01-22?,"{""tool"":""get_weather"",""arguments"":{""city"":""Abu Dhabi"",""date"":""2026-01-22""}}","```json
+{""tool"": ""get_weather"", ""arguments"": {""city"": ""Abu Dhabi"", ""date"": ""2026-01-22""}}
+```",1,"{""tool"":""get_weather"",""arguments"":{""city"":""Abu Dhabi"",""date"":""2026-01-22""}}",1,correct,correct,yes,fenced JSON accepted
+te-0063,tool_call,"Request: Set up time with Sara Iqbal on December 6, 2026 at 6:00 pm.","{""tool"":""book_meeting"",""arguments"":{""person"":""Sara Iqbal"",""date"":""2026-12-06"",""time"":""18:00""}}","```json
+{""tool"": ""book_meeting"", ""arguments"": {""person"": ""Sara Iqbal"", ""date"": ""2026-12-06"", ""time"": ""18:00""}}
+```",1,"{""tool"":""book_meeting"",""arguments"":{""person"":""Sara Iqbal"",""date"":""2026-12-06"",""time"":""18:00""}}",1,correct,correct,yes,fenced JSON accepted; 6:00 pm -> 18:00 correct
+te-0139,tool_call,Request: Will it rain in Manila on 2026-11-01?,"{""tool"":""get_weather"",""arguments"":{""city"":""Manila"",""date"":""2026-11-01""}}","{""tool"": ""get_weather"", ""arguments"": {""city"": ""Manila"", ""date"": ""2026-11-01""}}",1,"{""tool"":""get_weather"",""arguments"":{""city"":""Manila"",""date"":""2026-11-01""}}",1,correct,correct,yes,
+te-0161,tool_call,Request: Check the status of order #R65084.,"{""tool"":""get_order_status"",""arguments"":{""order_id"":""R65084""}}","{""tool"": ""get_order_status"", ""arguments"": {""order_id"": ""R65084""}}",1,"{""tool"":""get_order_status"",""arguments"":{""order_id"":""R65084""}}",1,correct,correct,yes,
+te-0197,tool_call,Request: Any update on my order M69698?,"{""tool"":""get_order_status"",""arguments"":{""order_id"":""M69698""}}","{""tool"": ""get_order_status"", ""arguments"": {""order_id"": ""M69698""}}",1,"{""tool"":""get_order_status"",""arguments"":{""order_id"":""M69698""}}",1,correct,correct,yes,
+te-0150,tool_call,Request: Book a meeting with Nadia Khan on 2027-03-08 at 16:00.,"{""tool"":""book_meeting"",""arguments"":{""person"":""Nadia Khan"",""date"":""2027-03-08"",""time"":""16:00""}}","```json
+{""tool"": ""book_meeting"", ""arguments"": {""person"": ""Nadia Khan"", ""date"": ""2027-03-08"", ""time"": ""16:00""}}
+```",1,"{""tool"":""book_meeting"",""arguments"":{""person"":""Nadia Khan"",""date"":""2027-03-08"",""time"":""16:00""}}",1,correct,correct,yes,fenced JSON accepted
+te-0058,math,Problem: A bot answers 12 requests per minute. How many requests does it answer in 3 hours?,"Per hour: 12 x 60 = 720
+In 3 hours: 720 x 3 = 2160
+Answer: 2160","To solve this problem, we need to follow these steps:
+
+1. **Convert the time from hours to minutes**:
+   - There are 60 minutes in one hour.
+   - Therefore, in 3 hours, there are \( 3 \times 60 = 180 \) minutes.
+
+2. **Calculate the total number of requests answered**:
+   - The bot answers 12 requests per minute.
+   - So, in 180 minutes, the total number of requests is \( 12 \times 180 \).
+
+Let's perform the multiplication:
+
+\[
+12 \times 180 = 2160
+\]
+
+So, the total number of requests answered by the bot in 3 hours is **2160**.",0,"Per hour: 12 x 60 = 720
+In 3 hours: 720 x 3 = 2160
+Answer: 2160",1,"right number, wrong format",correct,yes,base number right (**2160**) but no Answer line: format failure
+te-0187,math,"Problem: An order has 10 monitor arms priced at 139 each, plus a delivery fee of 15. What is the order total?","Items: 10 x 139 = 1390
+Total: 1390 + 15 = 1405
+Answer: 1405","To solve this problem, we need to calculate the total cost of the monitor arms and add the delivery fee.
+
+First, let's calculate the cost of the monitor arms:
+\[ \text{Cost of monitor arms} = 10 \times 139 \]
+
+Now, let's perform the multiplication:
+\[ 10 \times 139 = 1390 \]
+
+So, the cost of the monitor arms is $1390.
+
+Next, we add the delivery fee to the cost of the monitor arms:
+\[ \text{Total cost} = \text{Cost of monitor arms} + \text{Delivery fee} \]
+\[ \text{Total cost} = 1390 + 15 \]
+
+Now, let's perform the addition:
+\[ 1390 + 15 = 1405 \]
+
+Therefore, the order total is **$1405**.",0,"Items: 10 x 139 = 1390
+Total: 1390 + 15 = 1405
+Answer: 1405",1,"right number, wrong format",correct,yes,base number right (**$1405**) but no Answer line
+te-0175,math,Problem: The price of a product went from 25 to 35. By what percentage did it increase?,"Change: 10
+Percentage: 10 / 25 x 100 = 40%
+Answer: 40","To calculate the percentage increase, we can use the formula:
+
+\[ \text{Percentage Increase} = \left( \frac{\text{New Price} - \text{Old Price}}{\text{Old Price}} \right) \times 100 \]
+
+Given:
+- Old Price (initial price) = $25
+- New Price (final price) = $35
+
+Plugging in these values into the formula:
+
+\[ \text{Percentage Increase} = \left( \frac{35 - 25}{25} \right) \times 100 \]
+\[ \text{Percentage Increase} = \left( \frac{10}{25} \right) \times 100 \]
+\[ \text{Percentage Increase} = 0.4 \times 100 \]
+\[ \text{Percentage Increase} = 40\% \]
+
+So, the answer is:
+
+**Answer:** 40%",0,"Change: 10
+Percentage: 10 / 25 x 100 = 40%
+Answer: 40",1,"right number, wrong format",correct,yes,"base writes ""**Answer:** 40%"": number right, markdown breaks the required format"
+te-0180,math,Problem: A team dinner costs 400. They add a 10% tip and split the bill equally between 5 people. How much does each person pay?,"With tip: 400 x 1.10 = 440
+Each: 440 / 5 = 88
+Answer: 88","To solve this problem, we need to follow these steps:
+
+1. Calculate the total cost including the tip.
+2. Divide the total cost by the number of people to find out how much each person pays.
+
+Let's start with step 1:
+
+The original cost of the meal is $400. The tip rate is 10%, so the tip amount is:
+\[ \text{Tip} = 400 \times \frac{10}{100} = 400 \times 0.10 = 40 \]
+
+Adding the tip to the original cost gives us the total cost:
+\[ \text{Total Cost} = 400 + 40 = 440 \]
+
+Now for step 2:
+
+We have 5 people sharing the total cost equally, so each person will pay:
+\[ \text{Amount per person} = \frac{440}{5} = 88 \]
+
+Therefore, each person pays $88.
+
+**Answer:** Each person pays $88.",0,"With tip: 400 x 1.10 = 440
+Each: 440 / 5 = 88
+Answer: 88",1,"right number, wrong format",correct,yes,"base ""**Answer:** Each person pays $88"": number right, format wrong"
+te-0122,math,Problem: A team dinner costs 265. They add a 10% tip and split the bill equally between 6 people. How much does each person pay?,"With tip: 265 x 1.10 = 291.50
+Each: 291.50 / 6 = 48.58
+Answer: 48.58","To solve this problem, we need to follow these steps:
+
+1. Calculate the total cost including the tip.
+2. Divide the total cost by the number of people to find out how much each person pays.
+
+Let's start with step 1:
+
+The original cost of the meal is $265. The tip rate is 10%, so the tip amount is:
+\[ \text{Tip} = 265 \times \frac{10}{100} = 26.5 \]
+
+Adding the tip to the original cost gives us the total cost:
+\[ \text{Total Cost} = 265 + 26.5 = 291.5 \]
+
+Now for step 2:
+
+We have 6 people sharing the total cost equally, so each person will pay:
+\[ \text{Amount per Person} = \frac{291.5}{6} \approx 48.5833 \]
+
+So, each person pays approximately $48.58 (rounded to two decimal places).
+
+Therefore, the answer is:
+\[ Answer: 48.58 \]",0,"With tip: 265 x 1.10 = 291.50
+Each: 291.50 / 6 = 48.58
+Answer: 48.58",1,"right number, wrong format",correct,yes,"BORDERLINE: base has ""\[ Answer: 48.58 \]"" - right number, Answer not at line start; strict metric follows the instruction"
+te-0099,math,"Problem: An order has 13 webcams priced at 53 each, plus a delivery fee of 10. What is the order total?","Items: 13 x 53 = 689
+Total: 689 + 10 = 699
+Answer: 699","To solve this problem, we need to calculate the total cost of the webcams and add the delivery fee.
+
+First, let's find the total cost of the webcams:
+\[ \text{Total cost of webcams} = \text{Number of webcams} \times \text{Price per webcam} \]
+\[ \text{Total cost of webcams} = 13 \times 53 \]
+
+Now, let's perform the multiplication:
+\[ 13 \times 53 = 689 \]
+
+So, the total cost for the webcams is $689.
+
+Next, we add the delivery fee to the total cost of the webcams:
+\[ \text{Order total} = \text{Total cost of webcams} + \text{Delivery fee} \]
+\[ \text{Order total} = 689 + 10 \]
+
+Finally, let's perform the addition:
+\[ 689 + 10 = 699 \]
+
+Therefore, the order total is **$699**.",0,"Items: 13 x 53 = 689
+Total: 689 + 10 = 699
+Answer: 699",1,"right number, wrong format",correct,yes,"base number right (**$699**), no Answer line"
+te-0064,math,Problem: The price of a product went from 200 to 120. By what percentage did it decrease?,"Change: 80
+Percentage: 80 / 200 x 100 = 40%
+Answer: 40","To calculate the percentage decrease in the price of the product, we can use the following formula:
+
+\[
+\text{Percentage Decrease} = \left( \frac{\text{Original Price} - \text{New Price}}{\text{Original Price}} \right) \times 100
+\]
+
+Given:
+- Original Price (P1) = 200
+- New Price (P2) = 120
+
+Substitute these values into the formula:
+
+\[
+\text{Percentage Decrease} = \left( \frac{200 - 120}{200} \right) \times 100
+\]
+
+Calculate the difference between the original and new prices:
+
+\[
+200 - 120 = 80
+\]
+
+Now divide this result by the original price:
+
+\[
+\frac{80}{200} = 0.4
+\]
+
+Finally, multiply by 100 to convert to a percentage:
+
+\[
+0.4 \times 100 = 40\%
+\]
+
+So, the price decreased by **40%**. Answer: 40%.",0,"Change: 80
+Percentage: 80 / 200 x 100 = 40%
+Answer: 40",1,"right number, wrong format",correct,yes,"BORDERLINE: base ends ""... by **40%**. Answer: 40%."" - right number, Answer not on its own line"

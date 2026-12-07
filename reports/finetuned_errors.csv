@@ -1,0 +1,23 @@
+id,task,auto_error_type,reference,finetuned_output,base_correct,cause (data/model/training),explanation
+te-0037,math,wrong number (48.8 vs 50.4),"With tip: 84 x 1.20 = 100.80
+Each: 100.80 / 2 = 50.40
+Answer: 50.40","With tip: 84 x 1.20 = 97.60
+Each: 97.60 / 2 = 48.80
+Answer: 48.80",0,model (+ data format),"84 x 1.20 written as 97.60 (correct 100.80); the division that follows is consistent with the wrong value. A 1.5B model doing decimal multiplication in a single step, with no room for intermediate steps in the terse target format."
+te-0053,math,no 'Answer:' line,"Per hour: 27 x 60 = 1620
+In 8 hours: 1620 x 8 = 12960
+Answer: 12960","Per hour: 27 x 60 = 1620
+In 8 hours: 1620 x 8 = 13, 600
+Answer: 13, 600",0,model,"1620 x 8 written as ""13, 600"" (correct 12960): wrong product and a malformed number with a comma+space that never occurs in training targets; the strict parser therefore finds no valid Answer line. Only 26 training targets contain a 5-digit intermediate result."
+te-0121,math,wrong number (39.26 vs 39.1),"With tip: 102 x 1.15 = 117.30
+Each: 117.30 / 3 = 39.10
+Answer: 39.10","With tip: 102 x 1.15 = 117.80
+Each: 117.80 / 3 = 39.26
+Answer: 39.26",0,model (+ data format),"102 x 1.15 = 117.80 (correct 117.30), then 117.80 / 3 = 39.26 (should be 39.27 even for its own value): two arithmetic slips. Format, template and rounding style are all correct."
+te-0129,math,wrong number (898 vs 798),"Subtotal: 7 x 152 = 1064
+Discount: 25% of 1064 = 266
+Total: 1064 - 266 = 798
+Answer: 798","Subtotal: 7 x 152 = 1064
+Discount: 25% of 1064 = 266
+Total: 1064 - 266 = 898
+Answer: 898",0,model,"Subtotal and discount are right (1064, 266) but 1064 - 266 = 898 (correct 798): a one-digit slip in subtraction. Pure arithmetic error, format perfect."

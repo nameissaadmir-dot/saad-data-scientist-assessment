@@ -1,0 +1,548 @@
+id,action,reason
+tr-00006,removed,truncated JSON (does not parse)
+tr-00011,removed,truncated JSON (does not parse)
+tr-00012,removed,refusal: 'I am unable to provide that information.'
+tr-00020,removed,overlaps test item te-0103 (same message after normalisation)
+tr-00023,fixed,"translated JSON keys ['produit', 'quantite', 'ville', 'date_livraison'] -> English"
+tr-00027,fixed,translated intent label 'bestellstatus' -> 'order_status'
+tr-00030,removed,empty response
+tr-00042,fixed,"translated JSON keys ['producto', 'cantidad', 'ciudad', 'fecha_entrega'] -> English"
+tr-00043,masked,phone in customer message
+tr-00050,removed,truncated JSON (does not parse)
+tr-00061,removed,"wrong tool: get_order_status, request needs get_weather"
+tr-00065,removed,overlaps test item te-0187 (same message after normalisation)
+tr-00066,fixed,translated intent label 'question_produit' -> 'product_question'
+tr-00069,masked,"e-mail, phone, name in customer message"
+tr-00077,removed,overlaps test item te-0119 (same message after normalisation)
+tr-00085,masked,"e-mail, phone in customer message"
+tr-00089,masked,"e-mail, name in customer message"
+tr-00090,fixed,translated intent label 'produktfrage' -> 'product_question'
+tr-00104,removed,"math answer in French/German/Spanish, no English working"
+tr-00107,masked,"e-mail, name in customer message"
+tr-00137,fixed,"translated JSON keys ['produkt', 'menge', 'stadt', 'lieferdatum'] -> English"
+tr-00138,masked,"e-mail, name in customer message"
+tr-00143,removed,"wrong intent label: 'change_address', message is product_question"
+tr-00155,removed,near duplicate of tr-00151
+tr-00159,removed,exact duplicate of tr-00018
+tr-00161,removed,"wrong intent label: 'technical_issue', message is speak_to_agent"
+tr-00174,removed,"refusal: ""I'm sorry, but I cannot assist with that."""
+tr-00175,removed,exact duplicate of tr-00166
+tr-00176,masked,"e-mail, phone, name in customer message"
+tr-00177,removed,truncated JSON (does not parse)
+tr-00181,fixed,translated intent label 'cancelar_pedido' -> 'cancel_order'
+tr-00184,masked,"e-mail, phone, name in customer message"
+tr-00187,removed,"wrong final answer: 1938.0, correct is 1936.0"
+tr-00191,removed,"wrong final answer: 45.0, correct is 50.0"
+tr-00195,removed,"math answer in French/German/Spanish, no English working"
+tr-00204,removed,wrong tool arguments: time='01:45' (should be '13:45')
+tr-00205,removed,"refusal: ""I'm sorry, but I cannot assist with that."""
+tr-00212,removed,near duplicate of tr-00181
+tr-00220,masked,"e-mail, phone in customer message"
+tr-00233,removed,near duplicate of tr-00086
+tr-00241,removed,"wrong final answer: 13.0, correct is 15.0"
+tr-00244,removed,"math answer in French/German/Spanish, no English working"
+tr-00266,removed,overlaps test item te-0012 (same message after normalisation)
+tr-00268,masked,"e-mail, name in customer message"
+tr-00277,removed,exact duplicate of tr-00153
+tr-00287,removed,exact duplicate of tr-00252
+tr-00291,removed,overlaps test item te-0128 (same message after normalisation)
+tr-00295,removed,wrong extracted value: delivery_date='2027-04-20' (should be '2027-04-19')
+tr-00304,removed,"math answer in French/German/Spanish, no English working"
+tr-00307,removed,"math answer in French/German/Spanish, no English working"
+tr-00308,removed,exact duplicate of tr-00102
+tr-00311,masked,"e-mail, phone in customer message"
+tr-00316,fixed,translated intent label 'solicitud_reembolso' -> 'refund_request'
+tr-00320,removed,"wrong final answer: 25.0, correct is 15.0"
+tr-00323,masked,"e-mail, phone, name in customer message"
+tr-00324,removed,exact duplicate of tr-00147
+tr-00334,removed,"truncated working, no final Answer line"
+tr-00340,removed,"truncated working, no final Answer line"
+tr-00344,masked,phone in customer message
+tr-00346,removed,wrong extracted value: delivery_date='2027-12-03' (should be '2027-03-12')
+tr-00351,removed,wrong extracted value: delivery_date='2026-06-20' (should be '2026-06-19')
+tr-00353,removed,"math answer in French/German/Spanish, no English working"
+tr-00368,fixed,"translated JSON keys ['produit', 'quantite', 'ville', 'date_livraison'] -> English"
+tr-00374,removed,exact duplicate of tr-00063
+tr-00378,masked,"e-mail, phone in customer message"
+tr-00381,fixed,"translated JSON keys ['producto', 'cantidad', 'ciudad', 'fecha_entrega'] -> English"
+tr-00384,removed,"math answer in French/German/Spanish, no English working"
+tr-00387,masked,phone in customer message
+tr-00388,removed,exact duplicate of tr-00009
+tr-00391,removed,near duplicate of tr-00297
+tr-00398,fixed,translated intent label 'pregunta_producto' -> 'product_question'
+tr-00401,removed,"refusal: ""I'm sorry, but I cannot assist with that."""
+tr-00416,removed,"wrong final answer: 261.0, correct is 260.0"
+tr-00420,removed,overlaps test item te-0138 (same message after normalisation)
+tr-00422,removed,near duplicate of tr-00194
+tr-00423,removed,empty response
+tr-00424,removed,overlaps test item te-0199 (identical instruction)
+tr-00434,removed,"truncated working, no final Answer line"
+tr-00448,removed,overlaps test item te-0168 (same message after normalisation)
+tr-00450,removed,overlaps test item te-0093 (same message after normalisation)
+tr-00451,masked,"e-mail, name in customer message"
+tr-00462,removed,exact duplicate of tr-00367
+tr-00467,masked,"e-mail, name in customer message"
+tr-00474,removed,"truncated working, no final Answer line"
+tr-00480,removed,truncated JSON (does not parse)
+tr-00492,removed,overlaps test item te-0173 (same message after normalisation)
+tr-00499,removed,exact duplicate of tr-00203
+tr-00504,removed,empty response
+tr-00506,removed,"wrong final answer: 20.95, correct is 18.45"
+tr-00508,removed,empty response
+tr-00510,removed,exact duplicate of tr-00051
+tr-00514,masked,"e-mail, name in customer message"
+tr-00519,removed,exact duplicate of tr-00511
+tr-00520,masked,phone in customer message
+tr-00524,masked,"e-mail, phone, name in customer message"
+tr-00525,removed,truncated JSON (does not parse)
+tr-00530,masked,phone in customer message
+tr-00532,removed,overlaps test item te-0119 (same message after normalisation)
+tr-00537,fixed,translated intent label 'bestellstatus' -> 'order_status'
+tr-00538,removed,empty response
+tr-00567,removed,overlaps test item te-0002 (same message after normalisation)
+tr-00569,removed,empty response
+tr-00578,masked,"e-mail, name in customer message"
+tr-00579,fixed,translated intent label 'estado_del_pedido' -> 'order_status'
+tr-00580,removed,"wrong tool: get_weather, request needs get_order_status"
+tr-00583,removed,overlaps test item te-0116 (same message after normalisation)
+tr-00593,removed,exact duplicate of tr-00396
+tr-00595,removed,truncated JSON (does not parse)
+tr-00597,masked,phone in customer message
+tr-00601,removed,truncated JSON (does not parse)
+tr-00605,removed,exact duplicate of tr-00051
+tr-00611,removed,"wrong intent label: 'speak_to_agent', message is billing_issue"
+tr-00612,removed,overlaps test item te-0192 (same message after normalisation)
+tr-00614,removed,"wrong tool arguments: from='BDT' (should be 'EUR'), to='EUR' (should be 'BDT')"
+tr-00627,masked,"e-mail, phone, name in customer message"
+tr-00629,masked,phone in customer message
+tr-00632,removed,"truncated working, no final Answer line"
+tr-00635,removed,wrong extracted value: quantity=14 (should be 4)
+tr-00638,removed,"truncated working, no final Answer line"
+tr-00640,removed,"math answer in French/German/Spanish, no English working"
+tr-00644,removed,exact duplicate of tr-00382
+tr-00657,removed,near duplicate of tr-00447
+tr-00662,masked,"e-mail, phone in customer message"
+tr-00663,removed,near duplicate of tr-00428
+tr-00664,removed,"wrong intent label: 'billing_issue', message is change_address"
+tr-00665,removed,exact duplicate of tr-00652
+tr-00670,masked,phone in customer message
+tr-00676,removed,empty response
+tr-00690,removed,exact duplicate of tr-00146
+tr-00691,removed,overlaps test item te-0093 (same message after normalisation)
+tr-00694,removed,truncated JSON (does not parse)
+tr-00696,masked,"e-mail, phone in customer message"
+tr-00705,masked,"e-mail, phone in customer message"
+tr-00711,removed,exact duplicate of tr-00395
+tr-00713,removed,exact duplicate of tr-00099
+tr-00716,fixed,translated intent label 'parler_a_un_agent' -> 'speak_to_agent'
+tr-00727,removed,wrong extracted value: delivery_date='2026-07-03' (should be '2026-03-07')
+tr-00728,removed,wrong extracted value: delivery_date='2027-08-10' (should be '2027-10-08')
+tr-00730,removed,"truncated working, no final Answer line"
+tr-00733,removed,near duplicate of tr-00245
+tr-00738,removed,overlaps test item te-0125 (identical instruction)
+tr-00742,removed,near duplicate of tr-00017
+tr-00749,removed,"wrong tool arguments: from='EUR' (should be 'CAD'), to='CAD' (should be 'EUR')"
+tr-00754,fixed,"translated JSON keys ['produkt', 'menge', 'stadt', 'lieferdatum'] -> English"
+tr-00758,removed,exact duplicate of tr-00380
+tr-00760,removed,"refusal: ""As an AI language model, I can't help with that request."""
+tr-00763,removed,near duplicate of tr-00574
+tr-00770,masked,"e-mail, name in customer message"
+tr-00772,removed,near duplicate of tr-00086
+tr-00774,removed,near duplicate of tr-00270
+tr-00775,removed,exact duplicate of tr-00625
+tr-00782,removed,exact duplicate of tr-00596
+tr-00783,masked,"e-mail, phone, name in customer message"
+tr-00787,removed,near duplicate of tr-00242
+tr-00802,fixed,"translated JSON keys ['produit', 'quantite', 'ville', 'date_livraison'] -> English"
+tr-00804,removed,"wrong intent label: 'billing_issue', message is technical_issue"
+tr-00806,removed,"math answer in French/German/Spanish, no English working"
+tr-00812,removed,near duplicate of tr-00017
+tr-00813,masked,phone in customer message
+tr-00820,fixed,"translated JSON keys ['producto', 'cantidad', 'ciudad', 'fecha_entrega'] -> English"
+tr-00823,removed,wrong extracted value: quantity=70 (should be 60)
+tr-00824,removed,overlaps test item te-0173 (same message after normalisation)
+tr-00826,removed,near duplicate of tr-00427
+tr-00827,removed,near duplicate of tr-00141
+tr-00835,removed,"wrong tool arguments: from='SAR' (should be 'GBP'), to='GBP' (should be 'SAR')"
+tr-00836,removed,exact duplicate of tr-00511
+tr-00837,removed,near duplicate of tr-00439
+tr-00838,removed,overlaps test item te-0002 (same message after normalisation)
+tr-00840,removed,truncated JSON (does not parse)
+tr-00843,removed,exact duplicate of tr-00103
+tr-00844,removed,"wrong final answer: 5515.0, correct is 5520.0"
+tr-00849,fixed,translated intent label 'estado_del_pedido' -> 'order_status'
+tr-00851,removed,"truncated working, no final Answer line"
+tr-00853,removed,near duplicate of tr-00438
+tr-00866,removed,empty response
+tr-00867,removed,near duplicate of tr-00489
+tr-00874,removed,truncated JSON (does not parse)
+tr-00883,removed,"wrong intent label: 'cancel_order', message is refund_request"
+tr-00888,removed,near duplicate of tr-00086
+tr-00897,removed,truncated JSON (does not parse)
+tr-00898,removed,near duplicate of tr-00729
+tr-00903,removed,exact duplicate of tr-00463
+tr-00910,removed,near duplicate of tr-00490
+tr-00913,removed,exact duplicate of tr-00856
+tr-00916,removed,truncated JSON (does not parse)
+tr-00917,removed,near duplicate of tr-00435
+tr-00921,removed,exact duplicate of tr-00878
+tr-00928,removed,"wrong final answer: 369.8, correct is 364.8"
+tr-00930,removed,near duplicate of tr-00008
+tr-00935,removed,exact duplicate of tr-00382
+tr-00938,removed,wrong extracted value: quantity=3 (should be 4)
+tr-00939,removed,near duplicate of tr-00696
+tr-00941,removed,near duplicate of tr-00451
+tr-00943,removed,overlaps test item te-0103 (same message after normalisation)
+tr-00946,removed,near duplicate of tr-00087
+tr-00947,removed,exact duplicate of tr-00396
+tr-00951,removed,"wrong final answer: 163.48, correct is 168.48"
+tr-00953,removed,near duplicate of tr-00634
+tr-00958,removed,exact duplicate of tr-00650
+tr-00961,removed,overlaps test item te-0103 (same message after normalisation)
+tr-00966,removed,exact duplicate of tr-00248
+tr-00967,removed,exact duplicate of tr-00259
+tr-00970,removed,near duplicate of tr-00129
+tr-00972,removed,near duplicate of tr-00326
+tr-00973,removed,truncated JSON (does not parse)
+tr-00978,removed,"wrong final answer: 13865.0, correct is 13860.0"
+tr-00980,removed,overlaps test item te-0028 (same message after normalisation)
+tr-00981,removed,"truncated working, no final Answer line"
+tr-00987,removed,empty response
+tr-00990,removed,wrong extracted value: delivery_date='2027-12-19' (should be '2027-12-18')
+tr-00991,removed,truncated JSON (does not parse)
+tr-01002,removed,truncated JSON (does not parse)
+tr-01006,removed,exact duplicate of tr-00210
+tr-01011,removed,truncated JSON (does not parse)
+tr-01016,removed,near duplicate of tr-00979
+tr-01019,removed,near duplicate of tr-00602
+tr-01020,removed,empty response
+tr-01025,removed,exact duplicate of tr-00796
+tr-01026,removed,wrong extracted value: quantity=40 (should be 39)
+tr-01033,removed,"math answer in French/German/Spanish, no English working"
+tr-01035,removed,wrong tool arguments: time='23:45' (should be '11:45')
+tr-01037,removed,overlaps test item te-0106 (identical instruction)
+tr-01043,removed,near duplicate of tr-00965
+tr-01046,removed,exact duplicate of tr-00618
+tr-01047,removed,near duplicate of tr-00211
+tr-01050,removed,truncated JSON (does not parse)
+tr-01052,fixed,"translated JSON keys ['produkt', 'menge', 'stadt', 'lieferdatum'] -> English"
+tr-01059,removed,truncated JSON (does not parse)
+tr-01062,removed,exact duplicate of tr-00854
+tr-01068,removed,exact duplicate of tr-00674
+tr-01069,removed,near duplicate of tr-00586
+tr-01074,removed,exact duplicate of tr-00259
+tr-01081,removed,near duplicate of tr-00509
+tr-01083,fixed,"translated JSON keys ['producto', 'cantidad', 'ciudad', 'fecha_entrega'] -> English"
+tr-01086,removed,"wrong tool: get_weather, request needs get_order_status"
+tr-01087,removed,near duplicate of tr-00357
+tr-01093,removed,overlaps test item te-0155 (identical instruction)
+tr-01098,removed,near duplicate of tr-00404
+tr-01100,removed,"wrong intent label: 'refund_request', message is technical_issue"
+tr-01109,fixed,translated intent label 'produktfrage' -> 'product_question'
+tr-01109,removed,near duplicate of tr-00090
+tr-01112,removed,wrong extracted value: quantity=58 (should be 57)
+tr-01113,removed,"wrong final answer: 3605.0, correct is 3600.0"
+tr-01115,removed,truncated JSON (does not parse)
+tr-01119,removed,exact duplicate of tr-00659
+tr-01121,removed,truncated JSON (does not parse)
+tr-01123,removed,exact duplicate of tr-00103
+tr-01126,removed,exact duplicate of tr-00047
+tr-01127,removed,"refusal: ""As an AI language model, I can't help with that request."""
+tr-01133,removed,near duplicate of tr-00383
+tr-01136,removed,near duplicate of tr-00550
+tr-01137,masked,phone in customer message
+tr-01138,removed,near duplicate of tr-00645
+tr-01139,removed,truncated JSON (does not parse)
+tr-01140,removed,"math answer in French/German/Spanish, no English working"
+tr-01141,removed,exact duplicate of tr-00380
+tr-01142,removed,"wrong final answer: -5.0, correct is 5.0"
+tr-01147,removed,exact duplicate of tr-01088
+tr-01149,removed,"truncated working, no final Answer line"
+tr-01151,removed,"truncated working, no final Answer line"
+tr-01153,removed,near duplicate of tr-00529
+tr-01155,removed,near duplicate of tr-00059
+tr-01157,removed,exact duplicate of tr-00932
+tr-01158,removed,exact duplicate of tr-00975
+tr-01162,masked,"e-mail, phone, name in customer message"
+tr-01166,removed,exact duplicate of tr-00093
+tr-01168,removed,"wrong intent label: 'billing_issue', message is technical_issue"
+tr-01177,removed,near duplicate of tr-00445
+tr-01186,removed,near duplicate of tr-00111
+tr-01189,removed,near duplicate of tr-00845
+tr-01192,removed,near duplicate of tr-00038
+tr-01193,removed,"truncated working, no final Answer line"
+tr-01195,removed,exact duplicate of tr-00591
+tr-01196,removed,wrong extracted value: quantity=24 (should be 23)
+tr-01197,removed,"math answer in French/German/Spanish, no English working"
+tr-01198,removed,"wrong intent label: 'refund_request', message is speak_to_agent"
+tr-01202,removed,empty response
+tr-01215,removed,"wrong tool: get_weather, request needs get_order_status"
+tr-01220,removed,near duplicate of tr-00684
+tr-01223,removed,overlaps test item te-0144 (identical instruction)
+tr-01225,removed,overlaps test item te-0044 (same message after normalisation)
+tr-01232,removed,exact duplicate of tr-01013
+tr-01234,fixed,"translated JSON keys ['producto', 'cantidad', 'ciudad', 'fecha_entrega'] -> English"
+tr-01235,removed,truncated JSON (does not parse)
+tr-01237,removed,exact duplicate of tr-00673
+tr-01238,removed,exact duplicate of tr-00999
+tr-01240,removed,truncated JSON (does not parse)
+tr-01243,removed,exact duplicate of tr-00240
+tr-01244,removed,"math answer in French/German/Spanish, no English working"
+tr-01251,removed,near duplicate of tr-00777
+tr-01253,masked,"e-mail, phone, name in customer message"
+tr-01256,removed,near duplicate of tr-00723
+tr-01263,removed,near duplicate of tr-00839
+tr-01269,fixed,translated intent label 'problema_tecnico' -> 'technical_issue'
+tr-01274,removed,exact duplicate of tr-00163
+tr-01278,removed,near duplicate of tr-00329
+tr-01279,removed,near duplicate of tr-01101
+tr-01281,removed,"wrong tool arguments: from='BDT' (should be 'GBP'), to='GBP' (should be 'BDT')"
+tr-01282,removed,truncated JSON (does not parse)
+tr-01284,removed,"wrong tool arguments: from='CAD' (should be 'BDT'), to='BDT' (should be 'CAD')"
+tr-01288,removed,exact duplicate of tr-00712
+tr-01295,removed,"wrong tool: get_order_status, request needs get_weather"
+tr-01304,removed,near duplicate of tr-00600
+tr-01310,removed,empty response
+tr-01313,removed,exact duplicate of tr-00776
+tr-01314,removed,near duplicate of tr-00573
+tr-01315,removed,near duplicate of tr-00923
+tr-01317,removed,overlaps test item te-0093 (same message after normalisation)
+tr-01319,masked,"e-mail, name in customer message"
+tr-01320,removed,near duplicate of tr-00934
+tr-01327,removed,near duplicate of tr-00922
+tr-01328,masked,"e-mail, name in customer message"
+tr-01343,fixed,"translated JSON keys ['produkt', 'menge', 'stadt', 'lieferdatum'] -> English"
+tr-01348,removed,truncated JSON (does not parse)
+tr-01351,removed,near duplicate of tr-00252
+tr-01358,removed,exact duplicate of tr-00302
+tr-01361,removed,wrong extracted value: quantity=22 (should be 23)
+tr-01363,removed,near duplicate of tr-00142
+tr-01366,removed,exact duplicate of tr-00997
+tr-01367,removed,exact duplicate of tr-01322
+tr-01368,removed,exact duplicate of tr-00099
+tr-01369,removed,near duplicate of tr-01241
+tr-01372,removed,overlaps test item te-0103 (same message after normalisation)
+tr-01374,removed,exact duplicate of tr-00248
+tr-01377,removed,near duplicate of tr-00258
+tr-01378,removed,near duplicate of tr-00704
+tr-01380,removed,exact duplicate of tr-00282
+tr-01386,removed,near duplicate of tr-00090
+tr-01387,removed,wrong tool arguments: time='06:30' (should be '18:30')
+tr-01391,removed,overlaps test item te-0103 (same message after normalisation)
+tr-01393,removed,"refusal: ""As an AI language model, I can't help with that request."""
+tr-01396,removed,overlaps test item te-0037 (identical instruction)
+tr-01398,fixed,"translated JSON keys ['produkt', 'menge', 'stadt', 'lieferdatum'] -> English"
+tr-01409,removed,exact duplicate of tr-01375
+tr-01411,removed,near duplicate of tr-00790
+tr-01415,removed,truncated JSON (does not parse)
+tr-01419,removed,near duplicate of tr-00971
+tr-01420,removed,near duplicate of tr-00648
+tr-01423,removed,near duplicate of tr-00129
+tr-01429,removed,exact duplicate of tr-00856
+tr-01431,removed,wrong extracted value: delivery_date='2026-01-25' (should be '2026-01-24')
+tr-01433,removed,"wrong tool arguments: from='EUR' (should be 'CAD'), to='CAD' (should be 'EUR')"
+tr-01434,removed,empty response
+tr-01435,removed,near duplicate of tr-00574
+tr-01436,removed,near duplicate of tr-01207
+tr-01438,removed,exact duplicate of tr-00146
+tr-01441,removed,exact duplicate of tr-00222
+tr-01449,removed,"wrong intent label: 'technical_issue', message is speak_to_agent"
+tr-01450,removed,"math answer in French/German/Spanish, no English working"
+tr-01452,removed,exact duplicate of tr-00203
+tr-01453,masked,"e-mail, phone, name in customer message"
+tr-01459,removed,"wrong final answer: 8410.0, correct is 8400.0"
+tr-01469,removed,near duplicate of tr-00437
+tr-01473,removed,near duplicate of tr-00923
+tr-01480,removed,exact duplicate of tr-00712
+tr-01482,removed,"wrong final answer: 6115.0, correct is 6120.0"
+tr-01485,removed,near duplicate of tr-00039
+tr-01487,removed,exact duplicate of tr-00047
+tr-01491,removed,"refusal: ""I'm sorry, but I cannot assist with that."""
+tr-01495,removed,"refusal: ""As an AI language model, I can't help with that request."""
+tr-01498,removed,exact duplicate of tr-00924
+tr-01499,removed,truncated JSON (does not parse)
+tr-01501,removed,near duplicate of tr-00240
+tr-01502,removed,near duplicate of tr-00068
+tr-01504,removed,near duplicate of tr-00164
+tr-01505,removed,overlaps test item te-0138 (same message after normalisation)
+tr-01508,fixed,"translated JSON keys ['produit', 'quantite', 'ville', 'date_livraison'] -> English"
+tr-01517,removed,"wrong final answer: 13210.0, correct is 13200.0"
+tr-01521,removed,empty response
+tr-01527,removed,near duplicate of tr-00785
+tr-01530,removed,exact duplicate of tr-00568
+tr-01531,removed,"wrong intent label: 'speak_to_agent', message is technical_issue"
+tr-01532,removed,wrong extracted value: delivery_date='2026-09-15' (should be '2026-09-14')
+tr-01533,masked,"e-mail, phone in customer message"
+tr-01536,removed,"truncated working, no final Answer line"
+tr-01538,removed,overlaps test item te-0163 (same message after normalisation)
+tr-01539,removed,exact duplicate of tr-00275
+tr-01540,removed,near duplicate of tr-00297
+tr-01542,removed,near duplicate of tr-01061
+tr-01549,removed,wrong extracted value: delivery_date='2027-05-12' (should be '2027-12-05')
+tr-01550,removed,"truncated working, no final Answer line"
+tr-01551,fixed,"translated JSON keys ['producto', 'cantidad', 'ciudad', 'fecha_entrega'] -> English"
+tr-01552,removed,overlaps test item te-0020 (identical instruction)
+tr-01554,removed,near duplicate of tr-01096
+tr-01557,removed,overlaps test item te-0059 (same message after normalisation)
+tr-01560,fixed,"translated JSON keys ['producto', 'cantidad', 'ciudad', 'fecha_entrega'] -> English"
+tr-01563,removed,overlaps test item te-0078 (identical instruction)
+tr-01564,masked,"e-mail, phone in customer message"
+tr-01566,removed,exact duplicate of tr-00800
+tr-01567,removed,near duplicate of tr-00684
+tr-01568,removed,truncated JSON (does not parse)
+tr-01576,removed,near duplicate of tr-00633
+tr-01577,removed,exact duplicate of tr-00796
+tr-01580,masked,"e-mail, phone in customer message"
+tr-01583,removed,near duplicate of tr-00696
+tr-01584,removed,near duplicate of tr-00685
+tr-01585,masked,"e-mail, name in customer message"
+tr-01591,removed,exact duplicate of tr-00018
+tr-01592,removed,"wrong intent label: 'product_question', message is billing_issue"
+tr-01596,removed,near duplicate of tr-00230
+tr-01601,removed,near duplicate of tr-00965
+tr-01602,removed,overlaps test item te-0051 (same message after normalisation)
+tr-01604,removed,refusal: 'I am unable to provide that information.'
+tr-01605,removed,exact duplicate of tr-00275
+tr-01613,fixed,translated intent label 'statut_commande' -> 'order_status'
+tr-01614,removed,exact duplicate of tr-00924
+tr-01615,removed,"wrong final answer: 34.81, correct is 34.31"
+tr-01619,masked,"e-mail, phone in customer message"
+tr-01620,removed,near duplicate of tr-01360
+tr-01622,removed,"wrong tool: get_order_status, request needs get_weather"
+tr-01627,removed,truncated JSON (does not parse)
+tr-01630,removed,exact duplicate of tr-00330
+tr-01632,removed,near duplicate of tr-01231
+tr-01634,removed,"truncated working, no final Answer line"
+tr-01635,removed,"wrong tool: get_weather, request needs get_order_status"
+tr-01640,removed,"math answer in French/German/Spanish, no English working"
+tr-01641,removed,"wrong final answer: 21.32, correct is 20.32"
+tr-01648,masked,"e-mail, phone, name in customer message"
+tr-01651,masked,"e-mail, phone in customer message"
+tr-01656,fixed,translated intent label 'rueckerstattung' -> 'refund_request'
+tr-01659,removed,near duplicate of tr-00684
+tr-01660,masked,"e-mail, name in customer message"
+tr-01661,removed,exact duplicate of tr-00940
+tr-01663,removed,near duplicate of tr-01545
+tr-01665,removed,exact duplicate of tr-00483
+tr-01672,removed,overlaps test item te-0103 (same message after normalisation)
+tr-01678,removed,near duplicate of tr-00628
+tr-01680,removed,truncated JSON (does not parse)
+tr-01681,removed,truncated JSON (does not parse)
+tr-01682,removed,"truncated working, no final Answer line"
+tr-01684,masked,"e-mail, name in customer message"
+tr-01687,removed,exact duplicate of tr-01077
+tr-01689,removed,exact duplicate of tr-00395
+tr-01691,removed,exact duplicate of tr-00410
+tr-01692,fixed,"translated JSON keys ['producto', 'cantidad', 'ciudad', 'fecha_entrega'] -> English"
+tr-01695,masked,"e-mail, phone in customer message"
+tr-01696,removed,overlaps test item te-0093 (identical instruction)
+tr-01700,removed,refusal: 'I am unable to provide that information.'
+tr-01701,removed,near duplicate of tr-00889
+tr-01704,removed,refusal: 'I am unable to provide that information.'
+tr-01707,removed,near duplicate of tr-00735
+tr-01708,removed,exact duplicate of tr-00250
+tr-01713,removed,"truncated working, no final Answer line"
+tr-01715,removed,exact duplicate of tr-01088
+tr-01716,removed,wrong extracted value: delivery_date='2026-07-11' (should be '2026-11-07')
+tr-01717,removed,wrong extracted value: delivery_date='2027-08-01' (should be '2027-01-08')
+tr-01718,removed,truncated JSON (does not parse)
+tr-01724,removed,exact duplicate of tr-00759
+tr-01726,removed,"wrong intent label: 'cancel_order', message is billing_issue"
+tr-01730,removed,truncated JSON (does not parse)
+tr-01733,removed,"wrong final answer: 69.0, correct is 67.0"
+tr-01735,removed,"truncated working, no final Answer line"
+tr-01736,removed,near duplicate of tr-00038
+tr-01737,removed,near duplicate of tr-00686
+tr-01744,removed,near duplicate of tr-01451
+tr-01754,removed,near duplicate of tr-01699
+tr-01757,removed,exact duplicate of tr-00652
+tr-01761,removed,exact duplicate of tr-01355
+tr-01762,removed,near duplicate of tr-01354
+tr-01767,removed,exact duplicate of tr-00315
+tr-01774,removed,near duplicate of tr-00734
+tr-01775,removed,near duplicate of tr-00702
+tr-01776,masked,"e-mail, phone in customer message"
+tr-01779,removed,near duplicate of tr-00451
+tr-01784,removed,"wrong tool: get_weather, request needs get_order_status"
+tr-01785,removed,near duplicate of tr-01573
+tr-01788,removed,"refusal: ""As an AI language model, I can't help with that request."""
+tr-01790,removed,truncated JSON (does not parse)
+tr-01791,removed,"wrong intent label: 'order_status', message is refund_request"
+tr-01792,removed,exact duplicate of tr-01056
+tr-01794,removed,"wrong final answer: 581.0, correct is 580.0"
+tr-01798,removed,exact duplicate of tr-00997
+tr-01799,removed,near duplicate of tr-00574
+tr-01800,removed,exact duplicate of tr-00330
+tr-01805,removed,exact duplicate of tr-00610
+tr-01809,removed,near duplicate of tr-01222
+tr-01813,removed,near duplicate of tr-01269
+tr-01818,removed,exact duplicate of tr-00222
+tr-01819,removed,truncated JSON (does not parse)
+tr-01822,removed,"wrong tool: get_order_status, request needs get_weather"
+tr-01825,removed,exact duplicate of tr-01666
+tr-01826,removed,"wrong tool: get_weather, request needs get_order_status"
+tr-01827,removed,truncated JSON (does not parse)
+tr-01828,masked,"e-mail, phone in customer message"
+tr-01831,fixed,translated intent label 'rechnungsproblem' -> 'billing_issue'
+tr-01832,removed,near duplicate of tr-00546
+tr-01833,removed,exact duplicate of tr-01323
+tr-01834,removed,exact duplicate of tr-00759
+tr-01837,removed,near duplicate of tr-00503
+tr-01843,removed,overlaps test item te-0153 (same message after normalisation)
+tr-01844,removed,overlaps test item te-0112 (identical instruction)
+tr-01848,removed,"wrong intent label: 'billing_issue', message is cancel_order"
+tr-01861,removed,empty response
+tr-01863,removed,near duplicate of tr-00871
+tr-01865,removed,near duplicate of tr-00900
+tr-01866,removed,wrong extracted value: quantity=69 (should be 59)
+tr-01869,removed,near duplicate of tr-00321
+tr-01873,removed,"wrong intent label: 'billing_issue', message is change_address"
+tr-01874,masked,phone in customer message
+tr-01876,removed,truncated JSON (does not parse)
+tr-01878,removed,"wrong tool: get_weather, request needs get_order_status"
+tr-01884,removed,"truncated working, no final Answer line"
+tr-01885,removed,exact duplicate of tr-00473
+tr-01890,removed,overlaps test item te-0089 (identical instruction)
+tr-01892,removed,near duplicate of tr-00230
+tr-01893,removed,near duplicate of tr-00534
+tr-01894,removed,exact duplicate of tr-00429
+tr-01899,masked,"e-mail, name in customer message"
+tr-01900,fixed,translated intent label 'estado_del_pedido' -> 'order_status'
+tr-01902,removed,near duplicate of tr-00046
+tr-01903,removed,near duplicate of tr-01302
+tr-01908,removed,exact duplicate of tr-00472
+tr-01910,removed,"wrong intent label: 'technical_issue', message is cancel_order"
+tr-01911,removed,exact duplicate of tr-00302
+tr-01915,removed,overlaps test item te-0016 (identical instruction)
+tr-01919,removed,near duplicate of tr-00558
+tr-01920,removed,exact duplicate of tr-00776
+tr-01922,removed,near duplicate of tr-00037
+tr-01927,removed,truncated JSON (does not parse)
+tr-01931,removed,"refusal: ""As an AI language model, I can't help with that request."""
+tr-01932,removed,near duplicate of tr-01468
+tr-01933,removed,exact duplicate of tr-00163
+tr-01936,removed,"wrong final answer: 900.0, correct is 905.0"
+tr-01938,removed,overlaps test item te-0119 (same message after normalisation)
+tr-01939,removed,near duplicate of tr-00688
+tr-01941,masked,"e-mail, phone, name in customer message"
+tr-01942,removed,overlaps test item te-0200 (same message after normalisation)
+tr-01945,removed,near duplicate of tr-01447
+tr-01949,removed,truncated JSON (does not parse)
+tr-01950,removed,exact duplicate of tr-00547
+tr-01953,removed,"truncated working, no final Answer line"
+tr-01956,removed,exact duplicate of tr-01412
+tr-01958,removed,exact duplicate of tr-00472
+tr-01959,removed,near duplicate of tr-01752
+tr-01960,removed,wrong extracted value: delivery_date='2027-05-10' (should be '2027-10-05')
+tr-01961,fixed,translated intent label 'probleme_technique' -> 'technical_issue'
+tr-01962,removed,exact duplicate of tr-01250
+tr-01967,removed,exact duplicate of tr-00610
+tr-01979,removed,"wrong intent label: 'refund_request', message is change_address"
+tr-01980,removed,near duplicate of tr-00544
+tr-01981,removed,near duplicate of tr-00449
+tr-01986,removed,near duplicate of tr-01175
+tr-01987,removed,near duplicate of tr-00180
+tr-01988,removed,"wrong intent label: 'refund_request', message is product_question"
+tr-01989,removed,"math answer in French/German/Spanish, no English working"
+tr-01992,removed,exact duplicate of tr-00965
+tr-01999,removed,exact duplicate of tr-00414

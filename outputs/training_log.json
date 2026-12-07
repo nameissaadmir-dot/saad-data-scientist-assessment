@@ -1,0 +1,196 @@
+{
+  "hyperparameters": {
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "quantization": "4-bit NF4, double quant, fp16 compute (QLoRA)",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "lora_target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "learning_rate": 0.0002,
+    "lr_scheduler": "cosine",
+    "warmup_ratio": 0.03,
+    "weight_decay": 0.0,
+    "per_device_train_batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "num_train_epochs": 2,
+    "max_seq_length": 512,
+    "max_grad_norm": 1.0,
+    "optimizer": "paged_adamw_8bit",
+    "precision": "fp16",
+    "gradient_checkpointing": true,
+    "loss": "assistant tokens only (prompt tokens masked with -100)",
+    "eval_every_steps": 10,
+    "seed": 42,
+    "gen_max_new_tokens": 256,
+    "gen_decoding": "greedy",
+    "gen_batch_size": 16
+  },
+  "gpu": "Tesla T4",
+  "peak_gpu_memory_gb": 5.94,
+  "training_time_min": 10.78,
+  "total_steps": 174,
+  "train_examples": 1385,
+  "val_examples": 155,
+  "final_train_loss": 0.0008,
+  "final_val_loss": 0.00640692887827754,
+  "initial_val_loss": 0.5258674025535583,
+  "train_loss_history": [
+    [
+      10,
+      0.2449
+    ],
+    [
+      20,
+      0.0287
+    ],
+    [
+      30,
+      0.0189
+    ],
+    [
+      40,
+      0.004
+    ],
+    [
+      50,
+      0.0038
+    ],
+    [
+      60,
+      0.0087
+    ],
+    [
+      70,
+      0.006
+    ],
+    [
+      80,
+      0.0075
+    ],
+    [
+      90,
+      0.0034
+    ],
+    [
+      100,
+      0.0012
+    ],
+    [
+      110,
+      0.0015
+    ],
+    [
+      120,
+      0.0038
+    ],
+    [
+      130,
+      0.0009
+    ],
+    [
+      140,
+      0.0024
+    ],
+    [
+      150,
+      0.0027
+    ],
+    [
+      160,
+      0.0019
+    ],
+    [
+      170,
+      0.0008
+    ]
+  ],
+  "val_loss_history": [
+    [
+      0,
+      0.5258674025535583
+    ],
+    [
+      10,
+      0.06710264086723328
+    ],
+    [
+      20,
+      0.024067392572760582
+    ],
+    [
+      30,
+      0.011241154745221138
+    ],
+    [
+      40,
+      0.00849096942692995
+    ],
+    [
+      50,
+      0.00551070598885417
+    ],
+    [
+      60,
+      0.006634959951043129
+    ],
+    [
+      70,
+      0.00819520466029644
+    ],
+    [
+      80,
+      0.007463029120117426
+    ],
+    [
+      90,
+      0.007083441596478224
+    ],
+    [
+      100,
+      0.006780562922358513
+    ],
+    [
+      110,
+      0.006719160825014114
+    ],
+    [
+      120,
+      0.006514078006148338
+    ],
+    [
+      130,
+      0.005772752687335014
+    ],
+    [
+      140,
+      0.005979449488222599
+    ],
+    [
+      150,
+      0.006288692820817232
+    ],
+    [
+      160,
+      0.0063826716504991055
+    ],
+    [
+      170,
+      0.00640692887827754
+    ]
+  ],
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "peft": "0.22.0",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.16.0"
+  }
+}
